@@ -85,7 +85,7 @@ figcaption{position:absolute;left:0;bottom:0;padding:16px 24px 18px;background:v
 .contact{background:var(--sea);color:var(--bone)}.contact .two{align-items:start}
 .tel{display:inline-block;margin:34px 0 14px;font-size:clamp(56px,7vw,104px);text-decoration:none;color:var(--sand)}
 .contact form{background:var(--bone);color:var(--ink);padding:clamp(24px,3vw,42px)}textarea{resize:vertical}
-.check{display:flex!important;gap:12px;align-items:center;min-height:44px;margin-bottom:16px}.check input{width:24px;height:24px;flex:none;accent-color:var(--red2)}#lead .btn{width:100%}#status{margin-top:12px;font-weight:500}#status:empty{display:none}
+#lead .btn{width:100%}#status{margin-top:12px;font-weight:500}#status:empty{display:none}
 footer{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center;padding:26px var(--g);background:var(--ink);color:#c7cbd2;font-size:15px}footer a{padding:10px 0}
 .rv{opacity:0;transform:translateY(38px)}.rv.in{opacity:1;transform:none;transition:opacity .7s,transform .9s var(--ease)}
 
@@ -283,7 +283,6 @@ details{border-bottom:2px solid var(--ink)}summary{list-style:none;cursor:pointe
       <label for="name">Как к&nbsp;вам обращаться</label><input id="name" name="name" autocomplete="name" required>
       <label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" required>
       <div id="msgbox"><label for="msg">Какой товар, сколько и&nbsp;откуда</label><textarea id="msg" name="message" rows="3"></textarea></div>
-      <label class="check"><input type="checkbox" id="ok" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
       <button class="btn" id="send">Отправить запрос</button>
       <p id="status" role="status"></p>
     </form>
